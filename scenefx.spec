@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      6a7c568bd7dbdac4b2b92d6b9fa73881c603d665
+%global commit      40c7188fe44e0701987ae690f7bbef7376efa8d4
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261119
+%global commitdate  20261201
 
 Name:           scenefx
 Version:        %{commitdate}git.%{shortcommit}
