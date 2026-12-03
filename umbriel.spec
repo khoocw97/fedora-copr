@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      ec129eb511d1d46eee31a63fdc0f9f39c9e35381
+%global commit      4681043f0d217383012c545cb94c97d367ef4e0b
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261201
+%global commitdate  20261203
 
 Name:           umbriel
 Version:        %{commitdate}git.%{shortcommit}
