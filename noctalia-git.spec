@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      8edd53891a96a290d8ee4a0fc0e9ae610477ccf2
+%global commit      16e4fbe501dfc93813905a981a6b9e8724870577
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261203
+%global commitdate  20261204
 
 Name:           noctalia-git
 Version:        %{commitdate}git.%{shortcommit}
