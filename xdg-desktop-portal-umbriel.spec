@@ -64,6 +64,7 @@ Umbriel 合成器的 xdg-desktop-portal 后端，实现 ScreenCast 与 Screensho
 %check
 test -x %{buildroot}%{_libexecdir}/%{name}
 test -x %{buildroot}%{_libexecdir}/umbriel-share-picker
+test -x %{buildroot}%{_bindir}/umbriel-global-shortcuts-editor
 
 %post
 %systemd_user_post %{name}.service
@@ -79,6 +80,7 @@ test -x %{buildroot}%{_libexecdir}/umbriel-share-picker
 %doc README.md
 %{_libexecdir}/xdg-desktop-portal-umbriel
 %{_libexecdir}/umbriel-share-picker
+%{_bindir}/umbriel-global-shortcuts-editor
 %{_datadir}/xdg-desktop-portal/portals/umbriel.portal
 %config %{_datadir}/xdg-desktop-portal/umbriel-portals.conf
 %{_datadir}/dbus-1/services/org.freedesktop.impl.portal.desktop.umbriel.service
@@ -91,6 +93,10 @@ test -x %{buildroot}%{_libexecdir}/umbriel-share-picker
 %{_userunitdir}/xdg-desktop-portal-umbriel.service
 
 %changelog
+* Tue Dec 08 2026 Weng <khoocw97@gmail.com>
+- Bump to 62bb045 (add application shortcut editor)
+- Package %{_bindir}/umbriel-global-shortcuts-editor (upstream #36)
+- Test for the editor binary in %%check
 * Wed Nov 18 2026 Weng <khoocw97@gmail.com>
 - Bump to 6b5e084 (noctalia-ui lib update)
 - Replace GTK4 picker with noctalia-ui: -Dpicker is now a boolean option
