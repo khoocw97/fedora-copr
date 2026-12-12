@@ -13,7 +13,6 @@ License:        MIT
 URL:            https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
 Source0:        %{url}/archive/%{commit}.tar.gz#/%{name}-%{version}.tar.gz
 
-BuildRequires:  dbus-daemon
 BuildRequires:  gcc-c++
 BuildRequires:  meson >= 1.3
 BuildRequires:  systemd-rpm-macros
@@ -28,7 +27,6 @@ BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(glesv2)
 BuildRequires:  pkgconfig(harfbuzz)
 BuildRequires:  pkgconfig(libdrm)
-BuildRequires:  pkgconfig(libei-1.0) >= 1.3
 BuildRequires:  pkgconfig(libpipewire-0.3)
 BuildRequires:  pkgconfig(nlohmann_json)
 BuildRequires:  pkgconfig(pango) >= 1.50
@@ -55,7 +53,7 @@ Umbriel 合成器的 xdg-desktop-portal 后端，实现 ScreenCast 与 Screensho
 %autosetup -n %{name}-%{commit}
 
 %build
-%meson -Dpicker=true
+%meson -Dpicker=true -Dtests=false
 %meson_build
 
 %install
@@ -93,6 +91,8 @@ test -x %{buildroot}%{_bindir}/umbriel-global-shortcuts-editor
 %{_userunitdir}/xdg-desktop-portal-umbriel.service
 
 %changelog
+* Sat Dec 12 2026 Weng <khoocw97@gmail.com>
+- Build with -Dtests=false; drop the test-only dbus-daemon and libei BuildRequires
 * Tue Dec 08 2026 Weng <khoocw97@gmail.com>
 - Bump to 62bb045 (add application shortcut editor)
 - Package %{_bindir}/umbriel-global-shortcuts-editor (upstream #36)
