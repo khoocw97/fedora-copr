@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      ad1c249d442096dda20fb895782e85ab8b422b15
+%global commit      b8bf7b67e4d7a0c121927866941a4a6dccc18f40
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261213
+%global commitdate  20261214
 
 Name:           noctalia-greeter-git
 Version:        %{commitdate}git.%{shortcommit}

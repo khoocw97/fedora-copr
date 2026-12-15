@@ -1,6 +1,6 @@
 %global debug_package %{nil}
 
-%global commit      a7117a5f49069c0f539a000b96eadbd76d655309
+%global commit      ff89abd23aac80dfcfb2526b8741d066259fb17e
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global commitdate  20261214
 
