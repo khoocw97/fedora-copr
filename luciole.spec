@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      4a9bc912373868181d128f52607aaf5bc38c50e3
+%global commit      366d4cc51e910769734b52ab1fa7cd88e58f8ba1
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261213
+%global commitdate  20261215
 
 Name:           luciole
 Version:        %{commitdate}git.%{shortcommit}
@@ -66,6 +66,7 @@ Requires:       shared-mime-info
 Requires:       (ffmpeg-free or ffmpeg)
 Recommends:     7zip
 Recommends:     ffmpegthumbnailer
+Recommends:     udisks2
 Recommends:     xdg-terminal-exec
 
 %description
@@ -110,6 +111,9 @@ install -Dpm 0644 lib/assets/fonts/tabler-icons-license.txt \
 %{_datadir}/fish/vendor_completions.d/luciole.fish
 
 %changelog
+* Tue Dec 15 2026 Weng <khoocw97@gmail.com> - 20261215git.366d4cc-1
+- Bump to 366d4cc (upstream v1.2.0, werror off for packagers)
+- Recommend udisks2 for mounting unmounted drives
 * Wed Nov 18 2026 Weng <khoocw97@gmail.com> - 20261118git.c142a4b-1
 - Bump to c142a4b
 - Drop glycin-2 BuildRequires, gdk-pixbuf >= 2.42 (upstream 5da0255)
