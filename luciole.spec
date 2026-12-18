@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      284f6d1dfcbaad1f9a6a44ac4f2f0e4b1c6d99ea
+%global commit      9c8aa0ae7a7645de79ed00b41c69b125897adf28
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261216
+%global commitdate  20261218
 
 Name:           luciole
 Version:        %{commitdate}git.%{shortcommit}
