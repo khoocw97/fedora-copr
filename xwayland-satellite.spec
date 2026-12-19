@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      eede1fd60293f2d2b49d4cbd7fb884b493e27854
+%global commit      024fb12d91dea0910ab86b8b587e8f61be99231d
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261217
+%global commitdate  20261219
 
 Name:           xwayland-satellite
 Version:        %{commitdate}git.%{shortcommit}
