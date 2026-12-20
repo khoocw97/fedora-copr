@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      dbd56f0d0026424762b98dd74319a88146303de7
+%global commit      e9579f447d7816c9b7056f6c5e3c929684c112f9
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261219
+%global commitdate  20261220
 
 Name:           mangowm
 Version:        %{commitdate}git.%{shortcommit}
