@@ -84,10 +84,8 @@ Suggests:       oo7-daemon
 
 Provides:       PolicyKit-authentication-agent
 # Vendored by default; upstream has an all-or-nothing system_libraries option and
-# none of the four are packaged separately in Fedora.
-Provides:       bundled(fzy) = 1.1
+# neither of the two is packaged separately in Fedora.
 Provides:       bundled(luau) = 0.742
-Provides:       bundled(material-color-utilities) = 1a34bd2
 Provides:       bundled(wuffs) = 0.4.0.alpha.9
 
 %description
@@ -104,10 +102,8 @@ Noctalia 是一个原生 Wayland 桌面 Shell，把状态栏、启动器、通�
 cp lib/assets/fonts/tabler-icons-license.txt LICENSE.tabler
 cp lib/third_party/wuffs/LICENSE-APACHE LICENSE-Apache-2.0.wuffs
 cp lib/third_party/wuffs/LICENSE-MIT LICENSE-MIT.wuffs
-cp third_party/fzy/LICENSE LICENSE.fzy
 cp third_party/luau/LICENSE.txt LICENSE.luau
 cp third_party/luau/lua_LICENSE.txt LICENSE.luau_lua
-cp third_party/material_color_utilities/LICENSE LICENSE.material-color_utilities
 
 %build
 %meson \
@@ -131,7 +127,7 @@ install -d -m 0755 %{buildroot}%{zsh_completions_dir}
 
 %files
 %license LICENSE LICENSE.tabler LICENSE-Apache-2.0.wuffs LICENSE-MIT.wuffs
-%license LICENSE.fzy LICENSE.luau LICENSE.luau_lua LICENSE.material-color_utilities
+%license LICENSE.luau LICENSE.luau_lua
 %doc README.md
 %{_bindir}/noctalia
 %{_libexecdir}/noctalia/noctalia-pam-helper
