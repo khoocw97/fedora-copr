@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | `fuzzel` | Wayland 应用启动器 / 模糊查找 | [dnkl/fuzzel](https://codeberg.org/dnkl/fuzzel) |
 | `ly` | 轻量 TUI 显示管理器 | [fairyglade/ly](https://codeberg.org/fairyglade/ly) |
-| `mangowm` | 基于 dwl 的 Wayland 合成器 | [mangowm/mango](https://github.com/mangowm/mango) |
+| `mango-git` | 基于 dwl 的 Wayland 合成器（git 快照） | [mangowm/mango](https://github.com/mangowm/mango) |
 | `scenefx` | wlroots scene API 替代实现（含特效） | [wlrfx/scenefx](https://github.com/wlrfx/scenefx) |
 | `umbriel` | 基于 wlroots 的 Wayland 合成器 | [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) |
 | `xdg-desktop-portal-umbriel` | Umbriel 的 xdg-desktop-portal 后端 | [noctalia-dev/xdg-desktop-portal-umbriel](https://github.com/noctalia-dev/xdg-desktop-portal-umbriel) |

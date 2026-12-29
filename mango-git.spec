@@ -1,10 +1,10 @@
 %global debug_package %{nil}
 
-%global commit      39b5b595c5f04b01edd22e183a6e8725d147bfa0
+%global commit      c2dfcc45cc3c2f6e8efef02706dc8b4098dba4e8
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261228
+%global commitdate  20261229
 
-Name:           mangowm
+Name:           mango-git
 Version:        %{commitdate}git.%{shortcommit}
 Release:        1%{?dist}
 Summary:        Practical and powerful Wayland compositor based on dwl
@@ -19,11 +19,14 @@ ExclusiveArch:  none
 ExclusiveArch:  x86_64 aarch64
 %endif
 
+Conflicts:      mango
+
 BuildRequires:  gcc
 BuildRequires:  meson >= 1.3
 BuildRequires:  ninja-build
 BuildRequires:  pkgconfig
 BuildRequires:  systemd-rpm-macros
+BuildRequires:  pkgconfig(glesv2)
 BuildRequires:  pkgconfig(libdrm)
 BuildRequires:  pkgconfig(xcb)
 BuildRequires:  pkgconfig(xcb-icccm)
@@ -94,6 +97,10 @@ test -x %{buildroot}%{_bindir}/mangonag
 %{_userunitdir}/mango-session.target
 
 %changelog
+* Wed Dec 30 2026 Weng <khoocw97@gmail.com>
+- Rename package to mango-git and conflict with Fedora mango
+- Add BuildRequires pkgconfig(glesv2) (upstream meson.build)
+- Bump to c2dfcc4 (upstream 0.19.23)
 * Mon Oct 05 2026 Weng <khoocw97@gmail.com>
 - Package new /etc/mango/config.toml
 * Mon Oct 05 2026 Weng <khoocw97@gmail.com>
