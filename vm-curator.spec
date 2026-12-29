@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      a31e32e528bd8dac77da51bee8d9aa41642fb3bb
+%global commit      321e4ac9ce924259fefe11f43ac31b462dffece9
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261017
+%global commitdate  20261228
 
 Name:           vm-curator
 Version:        %{commitdate}git.%{shortcommit}
