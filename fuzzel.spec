@@ -25,7 +25,7 @@ BuildRequires:  meson >= 0.58
 BuildRequires:  nanosvg-devel
 BuildRequires:  tllist-static
 BuildRequires:  pkgconfig(cairo)
-BuildRequires:  pkgconfig(fcft) >= 3.3.1
+BuildRequires:  pkgconfig(fcft) >= 3.4.0
 BuildRequires:  pkgconfig(fontconfig)
 BuildRequires:  pkgconfig(libpng)
 BuildRequires:  pkgconfig(pixman-1) >= 0.46.0
@@ -74,5 +74,7 @@ rm %{buildroot}%{_docdir}/%{name}/LICENSE
 %{_sysconfdir}/xdg/%{name}/
 
 %changelog
+* Wed Dec 30 2026 Weng <khoocw97@gmail.com>
+- Require pkgconfig(fcft) >= 3.4.0 (upstream meson.build)
 * Tue Sep 29 2026 Weng <khoocw97@gmail.com>
 - Initial package

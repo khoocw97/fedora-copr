@@ -109,6 +109,7 @@ test -x %{buildroot}%{_bindir}/start-umbriel
 %{_licensedir}/%{name}/umbrielfx/LICENSE
 %{_bindir}/umbriel
 %{_bindir}/start-umbriel
+%{_bindir}/start-umbriel-desktop
 %config(noreplace) %{_datadir}/umbriel/config.toml
 %{_datadir}/umbriel/effects/
 %{_datadir}/wayland-sessions/umbriel.desktop
