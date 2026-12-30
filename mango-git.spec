@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      c2dfcc45cc3c2f6e8efef02706dc8b4098dba4e8
+%global commit      c5d2fc36b2ba1a032e5a27530ecae25878ce5f82
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261229
+%global commitdate  20261230
 
 Name:           mango-git
 Version:        %{commitdate}git.%{shortcommit}
