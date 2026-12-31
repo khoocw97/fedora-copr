@@ -98,9 +98,10 @@ jobs:
           bump github noctalia-dev/noctalia-greeter noctalia-greeter-git.spec
           bump github mroboff/vm-curator vm-curator.spec
           bump github mangowm/mango mango-git.spec
-          bump github wlrfx/scenefx scenefx.spec
+          # scenefx pinned at 37ccd72, newer break mango-git
+          # bump github wlrfx/scenefx scenefx.spec
           bump github Supreeeme/xwayland-satellite xwayland-satellite.spec
-          # ly pinned at 55de3bc: f1fc335+ needs zig >=0.17.0, F44 only has 0.16.0
+          # ly pinned at 55de3bc: f1fc335+ needs zig >=0.17.0
           # bump codeberg fairyglade/ly ly.spec
           bump codeberg dnkl/fuzzel fuzzel.spec
 

@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      40c7188fe44e0701987ae690f7bbef7376efa8d4
+%global commit      37ccd723bef49e6891156ffafce8f549f01446cc
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261201
+%global commitdate  20260628
 
 Name:           scenefx
 Version:        %{commitdate}git.%{shortcommit}
@@ -76,6 +76,8 @@ Headers and pkg-config files for developing against %{name}.
 %{_libdir}/libscenefx-0.5.so
 
 %changelog
+* Thu Dec 31 2026 Weng <khoocw97@gmail.com>
+- Pin to upstream 0.5 release tag (37ccd72) for Mango compatibility
 * Thu Sep 24 2026 Weng <khoocw97@gmail.com>
 - Upstream uses versioned name libscenefx-0.5.so.0.5.0 + soname .so.0; unversioned .so belongs in -devel. See https://github.com/wlrfx/scenefx/issues/219
 
