@@ -1,8 +1,8 @@
 %global debug_package %{nil}
 
-%global commit      ed0aeb1f61a8e03ee21d26dc4f528dc6ef855271
+%global commit      b415259d78cf439b0d1fcc4b32e3b5a03eb62684
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commitdate  20261227
+%global commitdate  20270101
 
 Name:           fuzzel
 Version:        %{commitdate}git.%{shortcommit}
